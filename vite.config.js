@@ -6,5 +6,5 @@ import react from '@vitejs/plugin-react'
 // set base to '/portfolio/'. For a username.github.io repository, use '/'.
 export default defineConfig({
   plugins: [react()],
-  base: '/portfolio/'
+  base: '/'
 })
